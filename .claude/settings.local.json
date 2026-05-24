@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:dev.inkcad.com)",
+      "WebFetch(domain:jnlxjx.cn)",
+      "Bash(where tesseract *)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3)",
+      "Bash(pip3 install *)"
+    ]
+  }
+}
